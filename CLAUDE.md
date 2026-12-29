@@ -14,7 +14,8 @@ widens the scope.
 
 - Go, module path `fcuny.net/lsmac`. Use the Go version from `~/workspace/cpuids/go.mod`.
 - Use a `Makefile` for tasks, never a `justfile`. Targets: `build`, `test`,
-  `test-cov`, `vet`, `fmt`, `fmt-check`, `ci` (runs fmt-check, vet, test, build),
+  `test-cov`, `vet`, `staticcheck`, `fmt`, `fmt-check`, `ci` (runs fmt-check,
+  vet, staticcheck, test, build),
   `clean`, with `.PHONY` declared. Otherwise mirror `~/workspace/cpuids`: BSD
   3-Clause `LICENSE`, `.github/workflows/ci.yml` with gofmt, vet, `go test -race`
   and build. CI must run on `macos-latest` (arm64), since the collectors need Darwin.
